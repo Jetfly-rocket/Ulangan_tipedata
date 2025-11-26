@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jawaban Nomor 1</title>
+</head>
+<body>
+    <script>
+        //no.1
+        //buatkan tipedata object dengan properti nama : addidas, ukuran : 37, warna: putih
+        //dengan metode harga
+
+        var sepatu = {
+            nama: "addidas",
+            ukuran: "37",
+            warna: "putih",
+            harga: function(){
+                alert(`Harga dari sepatu ${this.nama} berukuran ${this.ukuran} dan berwarna ${this.warna} ini adalah : Rp. 500.000`);
+            }
+        };
+        sepatu.harga();
+    </script>
+</body>
+</html>
